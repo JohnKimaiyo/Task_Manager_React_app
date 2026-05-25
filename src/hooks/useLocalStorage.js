@@ -23,7 +23,5 @@ export function usePersistTasks(tasks, dispatch, ACTIONS) {
         // If saved data is corrupted, silently ignore
       }
     }
-    // Empty dependency array = runs once on mount only
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, []); // eslint-disable-line -- intentionally empty: runs once on mount only
 }
